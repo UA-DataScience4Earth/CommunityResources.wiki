@@ -16,6 +16,12 @@ Our wiki is organized into several key sections:
 
 - **Community Contributions**: A space for our meetup attendees and the broader community to share resources, tutorials, and other valuable content. If you've come across something great or have created something of your own, consider adding it here!
 
+- **Communities of practice**: todo
+
+- **Computing/analysis platforms**: todo
+
+- **Specific use case tools**: todo
+
 ## Contribute to the Wiki
 
 This wiki thrives on community contributions. If you have a resource to share, feel free to make edits directly! We value diverse perspectives and are always looking to enrich our repository.
