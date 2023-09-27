@@ -7,7 +7,7 @@ This page is intended to be used as a general list of cool and useful software p
 - [xarray](https://docs.xarray.dev/en/stable/): Xarray makes working with labelled multi-dimensional arrays in Python simple, efficient, and fun!
 - [dask](https://docs.dask.org/en/stable/): Dask is a flexible library for parallel computing in Python.
 - [holoviz](https://holoviz.org/): A collection of high-level tools that make it easier to make interactive data visualization better and easier
-
+- [scikit-learn](https://scikit-learn.org/stable/): Machine learning for python
 
 ## R
 
