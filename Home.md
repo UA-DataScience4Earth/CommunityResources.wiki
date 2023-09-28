@@ -6,7 +6,7 @@ This wiki acts as our curated resource hub for all things related to Earth Scien
 
 Our wiki is organized into several key sections:
 
-- [**Articles**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Articles: Short form articles that give introductions/examples of data science methods and tools. These pieces can range from introductory overviews to deep dives into specific topics.
+- [**Articles**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Articles): Short form articles that give introductions/examples of data science methods and tools. These pieces can range from introductory overviews to deep dives into specific topics.
 
 - [**Tutorials**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Tutorials): Here, you'll find step-by-step guides on various earth data science topics, ranging from basic data manipulation in popular programming languages to advanced geospatial analysis techniques.
 
