@@ -10,13 +10,13 @@ Our wiki is organized into several key sections:
 
 - **Tutorials**: Here, you'll find step-by-step guides on various earth data science topics, ranging from basic data manipulation in popular programming languages to advanced geospatial analysis techniques.
 
-- **Software Packages**: Explore a collection of recommended software tools and packages that are essential for data analysis. Whether you're looking for statistical tools, visualization software, or specialized GIS packages, you'll find them here.
+- [**Software Packages**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Useful-software-packages): Explore a collection of recommended software tools and packages that are essential for data analysis. Whether you're looking for statistical tools, visualization software, or specialized GIS packages, you'll find them here.
 
 - **Textbooks**: For those looking for comprehensive knowledge, this section lists foundational textbooks that cover the breadth and depth of earth data science topics. We prefer this list to be limited to free textbooks that can be readily downloaded.
 
 - **Community Contributions**: A space for our meetup attendees and the broader community to share resources, tutorials, and other valuable content. If you've come across something great or have created something of your own, consider adding it here!
 
-- **Communities of practice**: todo
+- [**Communities of practice**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Communities-of-practice): todo
 
 - **Computing/analysis platforms**: todo
 
