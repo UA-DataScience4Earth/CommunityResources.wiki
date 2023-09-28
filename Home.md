@@ -22,6 +22,8 @@ Our wiki is organized into several key sections:
 
 - **Specific use case tools**: todo
 
+- **Miscellaneous**: If something doesn't quite fit, maybe consider dropping it in here!
+
 ## Contribute to the Wiki
 
 This wiki thrives on community contributions. If you have a resource to share, feel free to make edits directly! We value diverse perspectives and are always looking to enrich our repository.
