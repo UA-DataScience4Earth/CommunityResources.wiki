@@ -1,5 +1,3 @@
-# Useful software packages
-
 This page is intended to be used as a general list of cool and useful software packages. Generally most submissions are welcome, but we do prefer packages to be 1) open source, 2) well documented and supported, 3) generally applicable to the Earth sciences
 
 ## Python
