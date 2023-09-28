@@ -1,5 +1,3 @@
-# Articles
-
 ## Visualization
 
 - [20 simple, distinct colors](https://sashamaps.net/docs/resources/20-colors/): A simple, interactive tool to picking basic colors for data visualization.
