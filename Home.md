@@ -1,4 +1,4 @@
-# Welcome to the CommunityResources wiki!
+# Welcome to the UA Data Science 4 Earth Community Resources wiki!
 
 This wiki acts as our curated resource hub for all things related to Earth Science and Data Science. This wiki is designed to provide you with valuable resources, insights, and tools to aid in your research.
 
@@ -6,23 +6,23 @@ This wiki acts as our curated resource hub for all things related to Earth Scien
 
 Our wiki is organized into several key sections:
 
-- **Articles**: Short form articles that give introductions/examples of data science methods and tools. These pieces can range from introductory overviews to deep dives into specific topics.
+- [**Articles**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Articles: Short form articles that give introductions/examples of data science methods and tools. These pieces can range from introductory overviews to deep dives into specific topics.
 
-- **Tutorials**: Here, you'll find step-by-step guides on various earth data science topics, ranging from basic data manipulation in popular programming languages to advanced geospatial analysis techniques.
+- [**Tutorials**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Tutorials): Here, you'll find step-by-step guides on various earth data science topics, ranging from basic data manipulation in popular programming languages to advanced geospatial analysis techniques.
 
 - [**Software Packages**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Useful-software-packages): Explore a collection of recommended software tools and packages that are essential for data analysis. Whether you're looking for statistical tools, visualization software, or specialized GIS packages, you'll find them here.
 
-- **Textbooks**: For those looking for comprehensive knowledge, this section lists foundational textbooks that cover the breadth and depth of earth data science topics. We prefer this list to be limited to free textbooks that can be readily downloaded.
+- [**Textbooks**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Textbooks): For those looking for comprehensive knowledge, this section lists foundational textbooks that cover the breadth and depth of earth data science topics. We prefer this list to be limited to free textbooks that can be readily downloaded.
 
-- **Community Contributions**: A space for our meetup attendees and the broader community to share resources, tutorials, and other valuable content. If you've come across something great or have created something of your own, consider adding it here!
+- [**Community Contributions**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Community-contributions): A space for our meetup attendees and the broader community to share resources, tutorials, and other valuable content. If you've created something of your own, consider adding it here!
 
 - [**Communities of practice**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Communities-of-practice): todo
 
-- **Computing/analysis platforms**: todo
+- [**Computing/analysis platforms**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Computing-and-analysis-platforms): todo
 
-- **Specific use case tools**: todo
+- [**Specific use case tools**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Specific-use-case-tools): todo
 
-- **Miscellaneous**: If something doesn't quite fit, maybe consider dropping it in here!
+- [**Miscellaneous**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Miscellaneous): If something doesn't quite fit, maybe consider dropping it in here!
 
 ## Contribute to the Wiki
 
