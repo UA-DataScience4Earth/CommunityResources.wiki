@@ -11,8 +11,12 @@ This page is intended to be used as a general list of cool and useful software p
 ## R
 
 ## Julia
+-[Flux](https://fluxml.ai/Flux.jl/stable/): Flux is a library for machine learning. It comes "batteries-included" with many useful tools built in, but also lets you use the full power of the Julia language where you need it. 
+- [SciML](https://sciml.ai/): Composable open source software for scientific machine learning with differentiable programming. Physics-informed AI with the latest techniques, no hassle.
+
 
 ## Fortran
 - [Fortran-Keras Bridge](https://github.com/scientific-computing/FKB): This two-way bridge connects environments where deep learning resources are plentiful, with those where they are scarce.
 
 ## C/C++
+- [GDAL](https://gdal.org/index.html): GDAL is a translator library for raster and vector geospatial data formats.
