@@ -1,4 +1,15 @@
 ## Textbooks
 
 ## Machine learning
+- [Deep Learning](https://www.deeplearningbook.org/): The Deep Learning textbook is a resource intended to help students and practitioners enter the field of machine learning in general and deep learning in particular. The online version of the book is now complete and will remain available online for free. 
 - [Physics Based Deep Learning JupyterBook](https://physicsbaseddeeplearning.org/intro.html): An introductory look at incorporating physical constraints into deep learning.
+
+## Mathematics
+
+- [Numerical Methods for Scientific Computing](https://www.equalsharepress.com/media/NMFSC.pdf): A comprehensive graduate-level text on the mathematical theory and application of scientific computing algorithms. Other programming language implementations available [here](https://github.com/nmfsc)
+- [Algorithms for Optimization](https://algorithmsbook.com/optimization/files/optimization.pdf): A broad introduction to algorithms for optimal decision making under uncertainty. 
+
+## Hydrology
+
+- [Introduction to Hydrology](https://docs.google.com/forms/d/e/1FAIpQLSdwl6EPeBziIaXniHlCHMj6fWTw8k-dp_xMT1-4eoVDinKvIg/viewform): A google form that can be filled out to download Steve Margulis's introductory textbook on hydrologic sciences.
+- [Groundwater](https://www.un-igrac.org/sites/default/files/resources/files/Groundwater%20book%20-%20English.pdf): The seminal textbook by Freeze and Cherry on all things groundwater.
