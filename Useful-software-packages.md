@@ -13,5 +13,6 @@ This page is intended to be used as a general list of cool and useful software p
 ## Julia
 
 ## Fortran
+- [Fortran-Keras Bridge](https://github.com/scientific-computing/FKB): This two-way bridge connects environments where deep learning resources are plentiful, with those where they are scarce.
 
 ## C/C++
