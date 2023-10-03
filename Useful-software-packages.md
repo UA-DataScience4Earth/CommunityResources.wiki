@@ -11,7 +11,7 @@ This page is intended to be used as a general list of cool and useful software p
 ## R
 
 ## Julia
--[Flux](https://fluxml.ai/Flux.jl/stable/): Flux is a library for machine learning. It comes "batteries-included" with many useful tools built in, but also lets you use the full power of the Julia language where you need it. 
+- [Flux](https://fluxml.ai/Flux.jl/stable/): Flux is a library for machine learning. It comes "batteries-included" with many useful tools built in, but also lets you use the full power of the Julia language where you need it. 
 - [SciML](https://sciml.ai/): Composable open source software for scientific machine learning with differentiable programming. Physics-informed AI with the latest techniques, no hassle.
 
 
