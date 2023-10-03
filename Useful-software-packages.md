@@ -6,6 +6,7 @@ This page is intended to be used as a general list of cool and useful software p
 - [dask](https://docs.dask.org/en/stable/): Dask is a flexible library for parallel computing in Python.
 - [holoviz](https://holoviz.org/): A collection of high-level tools that make it easier to make interactive data visualization better and easier
 - [scikit-learn](https://scikit-learn.org/stable/): Machine learning for python
+- [UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction](https://umap-learn.readthedocs.io/en/latest/): Uniform Manifold Approximation and Projection (UMAP) is a dimension reduction technique that can be used for visualisation similarly to t-SNE, but also for general non-linear dimension reduction. 
 
 ## R
 
