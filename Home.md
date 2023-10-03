@@ -16,11 +16,11 @@ Our wiki is organized into several key sections:
 
 - [**Community Contributions**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Community-contributions): A space for our meetup attendees and the broader community to share resources, tutorials, and other valuable content. If you've created something of your own, consider adding it here!
 
-- [**Communities of practice**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Communities-of-practice): todo
+- [**Communities of practice**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Communities-of-practice): A collection of both local and general community groups working in similar spaces to the DS4E group.
 
-- [**Computing/analysis platforms**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Computing-and-analysis-platforms): todo
+- [**Computing/analysis platforms**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Computing-and-analysis-platforms): Resources for doing computation and analysis. This includes both free and paid platforms, and also welcomes suggestions for resources on getting grants/funding for computing credits for research purposes.
 
-- [**Specific use case tools**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Specific-use-case-tools): todo
+- [**Specific use case tools**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Specific-use-case-tools): A collection of community used tools for specific domain science tasks. Examples include specific model types, data processing routines, or aspects around practical applications in a research niche.
 
 - [**Miscellaneous**](https://github.com/UA-DataScience4Earth/CommunityResources/wiki/Miscellaneous): If something doesn't quite fit, maybe consider dropping it in here!
 
