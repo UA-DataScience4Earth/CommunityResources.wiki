@@ -11,3 +11,7 @@
 
 - [Introduction to Hydrology](https://docs.google.com/forms/d/e/1FAIpQLSdwl6EPeBziIaXniHlCHMj6fWTw8k-dp_xMT1-4eoVDinKvIg/viewform): A google form that can be filled out to download Steve Margulis's introductory textbook on hydrologic sciences.
 - [Groundwater](https://www.un-igrac.org/sites/default/files/resources/files/Groundwater%20book%20-%20English.pdf): The seminal textbook by Freeze and Cherry on all things groundwater.
+
+# Computational geoscience
+
+- [Machine Learning in the Geosciences](https://geo-smart.github.io/curriculum-book/about_this_book/about_this_book.html#): The GeoScience MAchine Learning Resources and Training (GeoSMART) framework provides an educational pathway and a foundation in open source scientific ecosystems and progresses through general ML theory, toolkits, and deployment on Cloud computing.
