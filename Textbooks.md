@@ -17,3 +17,7 @@
 - [Machine Learning in the Geosciences](https://geo-smart.github.io/curriculum-book/about_this_book/about_this_book.html#): The GeoScience MAchine Learning Resources and Training (GeoSMART) framework provides an educational pathway and a foundation in open source scientific ecosystems and progresses through general ML theory, toolkits, and deployment on Cloud computing.
 - [Artificial Intelligence for Earth Science](https://www.sciencedirect.com/book/9780323917377/artificial-intelligence-in-earth-science): Artificial Intelligence in Earth Science: Best Practices and Fundamental Challenges provides a comprehensive, step-by-step guide to AI workflows for solving problems in Earth Science.
 - [Introduction to Python in Earth Science Data Analysis](https://link.springer.com/book/10.1007/978-3-030-78055-5): Numerous step-by-step code examples in the field of Earth Sciences Allows proficient use of Python in visualizing, analyzing, and modelling geological data Specifically minded for teaching Python to geologists
+
+# Data visualization
+
+- [Scientific Visualization: Python + Matplotlib](https://github.com/rougier/scientific-visualization-book): An open access book on scientific visualization using python and matplotlib 
